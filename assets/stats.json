@@ -1,37 +1,37 @@
 {
-  "merged_upstream": 120,
+  "merged_upstream": 125,
   "repos": 17,
-  "open_upstream": 65,
+  "open_upstream": 60,
   "top": [
     {
       "repo": "cheaper-inference/OmniRoute",
-      "merged": 81,
-      "stars": 92077
+      "merged": 85,
+      "stars": 92304
     },
     {
       "repo": "iflytek/skillhub",
       "merged": 9,
-      "stars": 5527
+      "stars": 5533
     },
     {
       "repo": "multica-ai/multica",
-      "merged": 5,
-      "stars": 59034
+      "merged": 6,
+      "stars": 59209
     },
     {
       "repo": "jxxghp/MoviePilot",
       "merged": 4,
-      "stars": 12222
+      "stars": 12233
     },
     {
-      "repo": "JimLiu/open-artifact",
+      "repo": "openartifactsai/open-artifacts",
       "merged": 3,
-      "stars": 970
+      "stars": 1010
     },
     {
       "repo": "NousResearch/hermes-agent",
       "merged": 2,
-      "stars": 268108
+      "stars": 268426
     }
   ]
 }
