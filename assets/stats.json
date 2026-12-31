@@ -2,36 +2,208 @@
   "merged_upstream": 164,
   "repos": 16,
   "open_upstream": 19,
-  "top": [
+  "months": {
+    "2026-01": 0,
+    "2026-02": 1,
+    "2026-03": 0,
+    "2026-04": 0,
+    "2026-05": 1,
+    "2026-06": 0,
+    "2026-07": 4,
+    "2026-08": 19,
+    "2026-09": 11,
+    "2026-10": 36,
+    "2026-11": 45,
+    "2026-12": 47
+  },
+  "projects": {
+    "cheaper-inference/OmniRoute": 124,
+    "iflytek/skillhub": 10,
+    "multica-ai/multica": 7,
+    "jxxghp/MoviePilot": 4,
+    "NousResearch/hermes-agent": 3,
+    "banto6/haier": 2,
+    "JimLiu/baoyu-skills": 2,
+    "jxxghp/MoviePilot-Frontend": 2,
+    "Python-roborock/python-roborock": 2,
+    "shaongitbd/doory": 2,
+    "getzep/graphiti": 1,
+    "jxxghp/MoviePilot-Plugins": 1,
+    "mopocv/Ai-Link_A.O.Smith": 1,
+    "openclaw/openclaw": 1,
+    "Tencent/WeKnora": 1,
+    "wangty163/hass-air352": 1
+  },
+  "storage": [
     {
-      "repo": "cheaper-inference/OmniRoute",
-      "merged": 124,
-      "stars": 98188
+      "number": 8261,
+      "merged_at": "2026-07-23T12:50:58Z",
+      "design": true
     },
     {
-      "repo": "iflytek/skillhub",
-      "merged": 10,
-      "stars": 5640
+      "number": 8262,
+      "merged_at": "2026-07-23T12:51:06Z",
+      "design": true
     },
     {
-      "repo": "multica-ai/multica",
-      "merged": 7,
-      "stars": 62554
+      "number": 8757,
+      "merged_at": "2026-08-06T22:11:57Z",
+      "design": false
     },
     {
-      "repo": "jxxghp/MoviePilot",
-      "merged": 4,
-      "stars": 12396
+      "number": 17962,
+      "merged_at": "2026-11-08T22:19:14Z",
+      "design": false
     },
     {
-      "repo": "NousResearch/hermes-agent",
-      "merged": 3,
-      "stars": 278424
+      "number": 19669,
+      "merged_at": "2026-11-21T08:12:10Z",
+      "design": false
     },
     {
-      "repo": "JimLiu/baoyu-skills",
-      "merged": 2,
-      "stars": 28869
+      "number": 20996,
+      "merged_at": "2026-12-08T06:09:44Z",
+      "design": false
+    },
+    {
+      "number": 21003,
+      "merged_at": "2026-12-08T07:48:08Z",
+      "design": false
+    },
+    {
+      "number": 21006,
+      "merged_at": "2026-12-08T09:19:19Z",
+      "design": false
+    },
+    {
+      "number": 21018,
+      "merged_at": "2026-12-08T17:04:30Z",
+      "design": false
+    },
+    {
+      "number": 21468,
+      "merged_at": "2026-12-08T21:18:07Z",
+      "design": false
+    },
+    {
+      "number": 21043,
+      "merged_at": "2026-12-08T21:18:08Z",
+      "design": false
+    },
+    {
+      "number": 21023,
+      "merged_at": "2026-12-08T21:18:08Z",
+      "design": false
+    },
+    {
+      "number": 21471,
+      "merged_at": "2026-12-08T21:20:14Z",
+      "design": false
+    },
+    {
+      "number": 21469,
+      "merged_at": "2026-12-08T21:20:14Z",
+      "design": false
+    },
+    {
+      "number": 21046,
+      "merged_at": "2026-12-16T06:17:25Z",
+      "design": false
+    },
+    {
+      "number": 21457,
+      "merged_at": "2026-12-28T17:45:00Z",
+      "design": false
+    },
+    {
+      "number": 21045,
+      "merged_at": "2026-12-28T17:45:00Z",
+      "design": false
+    },
+    {
+      "number": 21455,
+      "merged_at": "2026-12-28T17:45:01Z",
+      "design": false
+    },
+    {
+      "number": 21019,
+      "merged_at": "2026-12-28T17:45:01Z",
+      "design": false
+    },
+    {
+      "number": 21470,
+      "merged_at": "2026-12-28T19:21:50Z",
+      "design": false
+    },
+    {
+      "number": 20997,
+      "merged_at": "2026-12-28T19:21:50Z",
+      "design": false
+    },
+    {
+      "number": 21466,
+      "merged_at": "2026-12-28T19:21:51Z",
+      "design": false
+    },
+    {
+      "number": 20944,
+      "merged_at": "2026-12-28T19:21:51Z",
+      "design": false
+    },
+    {
+      "number": 21047,
+      "merged_at": "2026-12-28T19:52:01Z",
+      "design": false
+    },
+    {
+      "number": 21044,
+      "merged_at": "2026-12-28T19:52:01Z",
+      "design": false
+    },
+    {
+      "number": 21025,
+      "merged_at": "2026-12-28T19:52:01Z",
+      "design": false
+    },
+    {
+      "number": 21024,
+      "merged_at": "2026-12-28T19:52:02Z",
+      "design": false
+    },
+    {
+      "number": 21464,
+      "merged_at": "2026-12-28T20:54:36Z",
+      "design": false
+    },
+    {
+      "number": 21461,
+      "merged_at": "2026-12-28T20:54:36Z",
+      "design": false
+    },
+    {
+      "number": 21143,
+      "merged_at": "2026-12-28T20:54:36Z",
+      "design": false
+    },
+    {
+      "number": 21449,
+      "merged_at": "2026-12-28T20:54:37Z",
+      "design": false
+    },
+    {
+      "number": 21022,
+      "merged_at": "2026-12-29T16:16:17Z",
+      "design": false
+    },
+    {
+      "number": 20945,
+      "merged_at": "2026-12-29T16:48:50Z",
+      "design": false
+    },
+    {
+      "number": 20946,
+      "merged_at": "2026-12-29T17:22:55Z",
+      "design": false
     }
   ]
 }

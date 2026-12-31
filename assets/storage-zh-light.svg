@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="266" viewBox="0 0 390 266" role="img">
+<title>OmniRoute 存储层改造</title>
+<rect x="1" y="1" width="388" height="264" rx="14" fill="#fdf9fc" stroke="#ead9ee" stroke-width="1.5"/>
+<text x="22" y="36" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="600" fill="#3b2f45" text-anchor="start">OmniRoute 存储层改造</text>
+<text x="22" y="71" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#75647f" text-anchor="start">7 月</text>
+<rect x="66" y="58" width="16" height="16" rx="4" fill="#8f5fa9"/>
+<rect x="87.6" y="58" width="16" height="16" rx="4" fill="#8f5fa9"/>
+<text x="22" y="101.6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#75647f" text-anchor="start">8 月</text>
+<rect x="66" y="88.6" width="16" height="16" rx="4" fill="#e59ac0"/>
+<text x="22" y="132.2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#75647f" text-anchor="start">11 月</text>
+<rect x="66" y="119.2" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="87.6" y="119.2" width="16" height="16" rx="4" fill="#e59ac0"/>
+<text x="22" y="162.8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#75647f" text-anchor="start">12 月</text>
+<rect x="66" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="87.6" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="109.2" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="130.8" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="152.4" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="174" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="195.6" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="217.2" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="238.8" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="260.4" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="282" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="303.6" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="325.2" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="346.8" y="149.8" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="66" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="87.6" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="109.2" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="130.8" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="152.4" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="174" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="195.6" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="217.2" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="238.8" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="260.4" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="282" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="303.6" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="325.2" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="346.8" y="171.4" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="66" y="193" width="16" height="16" rx="4" fill="#e59ac0"/>
+<rect x="22" y="231.6" width="13" height="13" rx="3" fill="#8f5fa9"/>
+<text x="41" y="243.1" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#75647f" text-anchor="start">设计文档</text>
+<rect x="172" y="231.6" width="13" height="13" rx="3" fill="#e59ac0"/>
+<text x="191" y="243.1" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#75647f" text-anchor="start">repository PR</text>
+</svg>

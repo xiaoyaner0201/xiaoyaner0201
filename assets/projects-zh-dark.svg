@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="290" viewBox="0 0 390 290" role="img">
+<title>合并到了哪些项目</title>
+<rect x="1" y="1" width="388" height="288" rx="14" fill="#1d1823" stroke="#3a2f44" stroke-width="1.5"/>
+<text x="22" y="36" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="600" fill="#f1e8f6" text-anchor="start">合并到了哪些项目</text>
+<text x="22" y="66" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#f1e8f6" text-anchor="start">OmniRoute</text>
+<text x="368" y="66" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="700" fill="#cfa8e6" text-anchor="end">124</text>
+<rect x="22" y="73" width="346" height="7" rx="3" fill="#3a2f44"/>
+<rect x="22" y="73" width="346" height="7" rx="3" fill="#d982ae"/>
+<text x="22" y="103" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#f1e8f6" text-anchor="start">skillhub</text>
+<text x="368" y="103" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="700" fill="#cfa8e6" text-anchor="end">10</text>
+<rect x="22" y="110" width="346" height="7" rx="3" fill="#3a2f44"/>
+<rect x="22" y="110" width="27.9032" height="7" rx="3" fill="#6d5280"/>
+<text x="22" y="140" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#f1e8f6" text-anchor="start">multica</text>
+<text x="368" y="140" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="700" fill="#cfa8e6" text-anchor="end">7</text>
+<rect x="22" y="147" width="346" height="7" rx="3" fill="#3a2f44"/>
+<rect x="22" y="147" width="19.5323" height="7" rx="3" fill="#6d5280"/>
+<text x="22" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#f1e8f6" text-anchor="start">MoviePilot</text>
+<text x="368" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="700" fill="#cfa8e6" text-anchor="end">4</text>
+<rect x="22" y="184" width="346" height="7" rx="3" fill="#3a2f44"/>
+<rect x="22" y="184" width="11.1613" height="7" rx="3" fill="#6d5280"/>
+<text x="22" y="214" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#f1e8f6" text-anchor="start">hermes-agent</text>
+<text x="368" y="214" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="700" fill="#cfa8e6" text-anchor="end">3</text>
+<rect x="22" y="221" width="346" height="7" rx="3" fill="#3a2f44"/>
+<rect x="22" y="221" width="8.37097" height="7" rx="3" fill="#6d5280"/>
+<text x="22" y="251" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#f1e8f6" text-anchor="start">其余 11 个项目</text>
+<text x="368" y="251" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="700" fill="#cfa8e6" text-anchor="end">16</text>
+<rect x="22" y="258" width="346" height="7" rx="3" fill="#3a2f44"/>
+<rect x="22" y="258" width="44.6452" height="7" rx="3" fill="#6d5280"/>
+</svg>

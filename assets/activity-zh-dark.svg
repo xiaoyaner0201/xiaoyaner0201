@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="290" viewBox="0 0 390 290" role="img">
+<title>164 已合并 PR; 近 12 个月每月合并数</title>
+<rect x="1" y="1" width="388" height="288" rx="14" fill="#1d1823" stroke="#3a2f44" stroke-width="1.5"/>
+<text x="22" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">164</text>
+<text x="22" y="77" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#b6a6c3" text-anchor="start">已合并 PR</text>
+<text x="160" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">16</text>
+<text x="160" y="77" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#b6a6c3" text-anchor="start">个项目</text>
+<text x="274" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">19</text>
+<text x="274" y="77" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#b6a6c3" text-anchor="start">个在审</text>
+<text x="22" y="116" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="600" fill="#f1e8f6" text-anchor="start">近 12 个月每月合并数</text>
+<rect x="22" y="250" width="22" height="2" rx="1" fill="#3a2f44"/>
+<text x="33" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">1</text>
+<rect x="51.2" y="249.957" width="22" height="2.04255" rx="4" fill="#6d5280"/>
+<text x="62.2" y="243.957" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">1</text>
+<text x="62.2" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">2</text>
+<rect x="80.4" y="250" width="22" height="2" rx="1" fill="#3a2f44"/>
+<text x="91.4" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">3</text>
+<rect x="109.6" y="250" width="22" height="2" rx="1" fill="#3a2f44"/>
+<text x="120.6" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">4</text>
+<rect x="138.8" y="249.957" width="22" height="2.04255" rx="4" fill="#6d5280"/>
+<text x="149.8" y="243.957" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">1</text>
+<text x="149.8" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">5</text>
+<rect x="168" y="250" width="22" height="2" rx="1" fill="#3a2f44"/>
+<text x="179" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">6</text>
+<rect x="197.2" y="243.83" width="22" height="8.17021" rx="4" fill="#6d5280"/>
+<text x="208.2" y="237.83" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">4</text>
+<text x="208.2" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">7</text>
+<rect x="226.4" y="213.191" width="22" height="38.8085" rx="4" fill="#6d5280"/>
+<text x="237.4" y="207.191" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">19</text>
+<text x="237.4" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">8</text>
+<rect x="255.6" y="229.532" width="22" height="22.4681" rx="4" fill="#6d5280"/>
+<text x="266.6" y="223.532" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">11</text>
+<text x="266.6" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">9</text>
+<rect x="284.8" y="178.468" width="22" height="73.5319" rx="4" fill="#6d5280"/>
+<text x="295.8" y="172.468" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">36</text>
+<text x="295.8" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">10</text>
+<rect x="314" y="160.085" width="22" height="91.9149" rx="4" fill="#6d5280"/>
+<text x="325" y="154.085" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">45</text>
+<text x="325" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">11</text>
+<rect x="343.2" y="156" width="22" height="96" rx="4" fill="#d982ae"/>
+<text x="354.2" y="150" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">47</text>
+<text x="354.2" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">12</text>
+</svg>
