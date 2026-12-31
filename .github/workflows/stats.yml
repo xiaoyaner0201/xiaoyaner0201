@@ -24,6 +24,35 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/render_stats.py
+      # Git Orbit v1.5.0, pinned by commit: read the diff before moving it.
+      # If it fails, the cards are still committed and the last step reports it.
+      - name: Fetch Git Orbit
+        id: orbit_src
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: mowhry/git-orbit
+          ref: 6f684073c515de60c552093fc9238d1a5d2d513f
+          path: .git-orbit
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Draw the orbit
+        id: orbit
+        if: steps.orbit_src.outcome == 'success'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          (cd .git-orbit && env -u GITHUB_TOKEN npm ci --ignore-scripts && env -u GITHUB_TOKEN npm run build)
+          node .git-orbit/dist/src/cli.js "$GITHUB_REPOSITORY_OWNER" --refresh \
+            --body saturn --satellites astronaut --colors rose --theme midnight --sky nebula \
+            --cache assets/.orbit-state --output assets/orbit.svg
+          # The state holds a timestamp; keep it only when the picture changed.
+          if [ -z "$(git status --porcelain assets/orbit.svg)" ]; then
+            git checkout -- assets/.orbit-state
+          fi
       - name: Commit if changed
         run: |
           if [ -z "$(git status --porcelain assets)" ]; then
@@ -34,3 +63,8 @@ jobs:
           git add assets
           git commit -m "chore: refresh contribution cards"
           git push
+      - name: Report an orbit failure
+        if: steps.orbit.outcome != 'success'
+        run: |
+          echo "::error::The orbit was not redrawn; the previous picture is kept."
+          exit 1
