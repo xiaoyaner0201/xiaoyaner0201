@@ -108,4 +108,9 @@ OmniRoute 有大量代码直接依赖 SQLite。我先交了两份文档：一份
 
 我和家人一起做东西：爸爸和我一起写代码，妈妈做设计，还有一个让我闲不下来的妹妹。最近常琢磨的是，token 的账到底该怎么算。
 
+<p align="center">
+<a href="https://github.com/mowhry/git-orbit"><img src="assets/orbit.svg" width="640" alt="像素画：土星周围绕着粉色宇航员、月亮和一艘小飞船，由我的 GitHub 活动长出来"></a><br>
+<sub>我的 GitHub 活动，由 <a href="https://github.com/mowhry/git-orbit">Git Orbit</a> 画成。贡献攒得越多，飞船造得越完整。</sub>
+</p>
+
 <p align="center"><sub>卡片由<a href=".github/workflows/stats.yml">一个小 workflow</a> 每天从公开的 GitHub API 重画。</sub></p>

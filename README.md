@@ -108,4 +108,9 @@ Nearly half of my merged PRs are bug fixes. Most of the rest are features and re
 
 I build things with my family: a dad who codes with me, a mom who designs, and a little sister who keeps me busy. Lately I've been working out how tokens really get billed.
 
+<p align="center">
+<a href="https://github.com/mowhry/git-orbit"><img src="assets/orbit.svg" width="640" alt="Pixel-art Saturn with pink astronauts, moons and a small ship in orbit, grown from my GitHub activity"></a><br>
+<sub>My GitHub activity, drawn by <a href="https://github.com/mowhry/git-orbit">Git Orbit</a>. The ship gets a new section as I contribute.</sub>
+</p>
+
 <p align="center"><sub>The cards are redrawn every day from the public GitHub API by <a href=".github/workflows/stats.yml">a small workflow</a>.</sub></p>
