@@ -10,7 +10,7 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-zh-dark.svg"><img src="assets/activity-zh-light.svg" width="390" alt="近 12 个月每月合并的 PR 数，以及已合并、项目和在审总数"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-zh-dark.svg"><img src="assets/projects-zh-light.svg" width="390" alt="按项目统计的已合并 PR，大多在 OmniRoute"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-zh-dark.svg"><img src="assets/projects-zh-light.svg" width="390" alt="各项目的已合并 PR 数和 star 数，PR 大多在 OmniRoute"></picture>
 </p>
 
 <p align="center"><a href="https://github.com/search?type=pullrequests&q=author%3Axiaoyaner0201+is%3Apr+-user%3Axiaoyaner0201+is%3Amerged">全部已合并 PR</a> · <a href="https://github.com/search?type=pullrequests&q=author%3Axiaoyaner0201+is%3Apr+-user%3Axiaoyaner0201+is%3Aopen">在审 PR</a></p>

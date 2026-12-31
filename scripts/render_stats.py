@@ -48,12 +48,15 @@ def token():
     return t or subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=True).stdout.strip()
 
 
-def search(token_, q, page=1, per_page=100):
-    url = "https://api.github.com/search/issues?" + urllib.parse.urlencode({"q": q, "per_page": per_page, "page": page})
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token_}",
-                                               "Accept": "application/vnd.github+json", "User-Agent": f"{USER}-profile"})
+def get(token_, path):
+    req = urllib.request.Request("https://api.github.com/" + path, headers={
+        "Authorization": f"Bearer {token_}", "Accept": "application/vnd.github+json", "User-Agent": f"{USER}-profile"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        d = json.load(r)
+        return json.load(r)
+
+
+def search(token_, q, page=1, per_page=100):
+    d = get(token_, "search/issues?" + urllib.parse.urlencode({"q": q, "per_page": per_page, "page": page}))
     if d.get("incomplete_results"):
         raise SystemExit("GitHub search returned incomplete results; keeping the previous cards")
     return d
@@ -78,6 +81,7 @@ def collect():
         months[merged[:7]] = months.get(merged[:7], 0) + 1
         if repo == OMNI and STORAGE.match(p["title"]):
             storage.append({"number": p["number"], "merged_at": merged, "design": "docs(db)" in p["title"]})
+    stars = {repo: get(t, f"repos/{repo}")["stargazers_count"] for repo in repos}
     today = datetime.datetime.now(datetime.timezone.utc)
     last = [divmod(today.year * 12 + today.month - 1 - i, 12) for i in range(11, -1, -1)]
     return {
@@ -85,9 +89,14 @@ def collect():
         "repos": len(repos),
         "open_upstream": search(t, base + " is:open", per_page=1)["total_count"],
         "months": {f"{y}-{m + 1:02d}": months.get(f"{y}-{m + 1:02d}", 0) for y, m in last},
-        "projects": dict(sorted(repos.items(), key=lambda r: (-r[1], r[0].lower()))),
+        "projects": {repo: {"merged": n, "stars": stars[repo]}
+                     for repo, n in sorted(repos.items(), key=lambda r: (-r[1], -stars[r[0]]))},
         "storage": sorted(storage, key=lambda s: s["merged_at"]),
     }
+
+
+def short(n):
+    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
 def text(x, y, s, size, fill, weight=400, anchor="start"):
@@ -126,13 +135,14 @@ def activity(s, c, t, lang):
 
 def projects(s, c, t, lang):
     rows, items = list(s["projects"].items()), []
-    items = [(name.split("/")[1], n) for name, n in rows[:5]]
+    items = [(name.split("/")[1], r["merged"], f'★ {short(r["stars"])}') for name, r in rows[:5]]
     if rows[5:]:
-        items.append((t["rest"].format(len(rows) - 5), sum(n for _, n in rows[5:])))
-    out, peak = [text(22, 36, t["where"], 14, c["ink"], 600)], max(n for _, n in items)
-    for i, (name, n) in enumerate(items):
+        items.append((t["rest"].format(len(rows) - 5), sum(r["merged"] for _, r in rows[5:]), ""))
+    out, peak = [text(22, 36, t["where"], 14, c["ink"], 600)], max(n for _, n, _ in items)
+    for i, (name, n, star) in enumerate(items):
         y = 66 + i * 37
         out += [text(22, y, name, 14, c["ink"]), text(W - 22, y, n, 14, c["accent"], 700, "end"),
+                text(W - 70, y, star, 13, c["soft"], 400, "end"),
                 rect(22, y + 7, W - 44, 7, c["line"], 3), rect(22, y + 7, max(6, n / peak * (W - 44)), 7, c["hot"] if i == 0 else c["bar"], 3)]
     return card(290, t["where"], c, out)
 

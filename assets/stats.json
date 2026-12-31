@@ -17,22 +17,70 @@
     "2026-12": 47
   },
   "projects": {
-    "cheaper-inference/OmniRoute": 124,
-    "iflytek/skillhub": 10,
-    "multica-ai/multica": 7,
-    "jxxghp/MoviePilot": 4,
-    "NousResearch/hermes-agent": 3,
-    "banto6/haier": 2,
-    "JimLiu/baoyu-skills": 2,
-    "jxxghp/MoviePilot-Frontend": 2,
-    "Python-roborock/python-roborock": 2,
-    "shaongitbd/doory": 2,
-    "getzep/graphiti": 1,
-    "jxxghp/MoviePilot-Plugins": 1,
-    "mopocv/Ai-Link_A.O.Smith": 1,
-    "openclaw/openclaw": 1,
-    "Tencent/WeKnora": 1,
-    "wangty163/hass-air352": 1
+    "cheaper-inference/OmniRoute": {
+      "merged": 124,
+      "stars": 98202
+    },
+    "iflytek/skillhub": {
+      "merged": 10,
+      "stars": 5641
+    },
+    "multica-ai/multica": {
+      "merged": 7,
+      "stars": 62559
+    },
+    "jxxghp/MoviePilot": {
+      "merged": 4,
+      "stars": 12397
+    },
+    "NousResearch/hermes-agent": {
+      "merged": 3,
+      "stars": 278440
+    },
+    "JimLiu/baoyu-skills": {
+      "merged": 2,
+      "stars": 28873
+    },
+    "shaongitbd/doory": {
+      "merged": 2,
+      "stars": 3303
+    },
+    "banto6/haier": {
+      "merged": 2,
+      "stars": 1294
+    },
+    "jxxghp/MoviePilot-Frontend": {
+      "merged": 2,
+      "stars": 316
+    },
+    "Python-roborock/python-roborock": {
+      "merged": 2,
+      "stars": 267
+    },
+    "openclaw/openclaw": {
+      "merged": 1,
+      "stars": 397179
+    },
+    "Tencent/WeKnora": {
+      "merged": 1,
+      "stars": 40342
+    },
+    "getzep/graphiti": {
+      "merged": 1,
+      "stars": 34077
+    },
+    "jxxghp/MoviePilot-Plugins": {
+      "merged": 1,
+      "stars": 481
+    },
+    "mopocv/Ai-Link_A.O.Smith": {
+      "merged": 1,
+      "stars": 7
+    },
+    "wangty163/hass-air352": {
+      "merged": 1,
+      "stars": 4
+    }
   },
   "storage": [
     {
