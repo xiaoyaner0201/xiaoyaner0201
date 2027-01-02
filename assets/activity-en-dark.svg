@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="290" viewBox="0 0 390 290" role="img">
-<title>164 merged PRs; Merged per month, last 12 months</title>
+<title>166 merged PRs; Merged per month, last 12 months</title>
 <rect x="1" y="1" width="388" height="288" rx="14" fill="#1d1823" stroke="#3a2f44" stroke-width="1.5"/>
-<text x="22" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">164</text>
+<text x="22" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">166</text>
 <text x="22" y="77" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#b6a6c3" text-anchor="start">merged PRs</text>
 <text x="160" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">16</text>
 <text x="160" y="77" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#b6a6c3" text-anchor="start">projects</text>
-<text x="274" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">22</text>
+<text x="274" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="36" font-weight="700" fill="#cfa8e6" text-anchor="start">20</text>
 <text x="274" y="77" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="400" fill="#b6a6c3" text-anchor="start">in review</text>
 <text x="22" y="116" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="600" fill="#f1e8f6" text-anchor="start">Merged per month, last 12 months</text>
 <rect x="22" y="249.957" width="22" height="2.04255" rx="4" fill="#6d5280"/>
@@ -38,6 +38,7 @@
 <rect x="314" y="156" width="22" height="96" rx="4" fill="#d982ae"/>
 <text x="325" y="150" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">47</text>
 <text x="325" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">D</text>
-<rect x="343.2" y="250" width="22" height="2" rx="1" fill="#3a2f44"/>
+<rect x="343.2" y="247.915" width="22" height="4.08511" rx="4" fill="#6d5280"/>
+<text x="354.2" y="241.915" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="600" fill="#f1e8f6" text-anchor="middle">2</text>
 <text x="354.2" y="271" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="400" fill="#b6a6c3" text-anchor="middle">J</text>
 </svg>

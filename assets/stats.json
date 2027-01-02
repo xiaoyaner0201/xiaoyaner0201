@@ -1,7 +1,7 @@
 {
-  "merged_upstream": 164,
+  "merged_upstream": 166,
   "repos": 16,
-  "open_upstream": 22,
+  "open_upstream": 20,
   "months": {
     "2026-02": 1,
     "2026-03": 0,
@@ -14,40 +14,40 @@
     "2026-10": 36,
     "2026-11": 45,
     "2026-12": 47,
-    "2027-01": 0
+    "2027-01": 2
   },
   "projects": {
     "cheaper-inference/OmniRoute": {
-      "merged": 124,
-      "stars": 98522
+      "merged": 126,
+      "stars": 98970
     },
     "iflytek/skillhub": {
       "merged": 10,
-      "stars": 5639
+      "stars": 5641
     },
     "multica-ai/multica": {
       "merged": 7,
-      "stars": 62625
+      "stars": 62682
     },
     "jxxghp/MoviePilot": {
       "merged": 4,
-      "stars": 12402
+      "stars": 12409
     },
     "NousResearch/hermes-agent": {
       "merged": 3,
-      "stars": 278637
+      "stars": 278889
     },
     "JimLiu/baoyu-skills": {
       "merged": 2,
-      "stars": 28878
+      "stars": 28895
     },
     "shaongitbd/doory": {
       "merged": 2,
-      "stars": 3307
+      "stars": 3318
     },
     "banto6/haier": {
       "merged": 2,
-      "stars": 1295
+      "stars": 1296
     },
     "jxxghp/MoviePilot-Frontend": {
       "merged": 2,
@@ -55,19 +55,19 @@
     },
     "Python-roborock/python-roborock": {
       "merged": 2,
-      "stars": 268
+      "stars": 267
     },
     "openclaw/openclaw": {
       "merged": 1,
-      "stars": 397225
+      "stars": 397283
     },
     "Tencent/WeKnora": {
       "merged": 1,
-      "stars": 40603
+      "stars": 40757
     },
     "getzep/graphiti": {
       "merged": 1,
-      "stars": 34090
+      "stars": 34109
     },
     "jxxghp/MoviePilot-Plugins": {
       "merged": 1,
